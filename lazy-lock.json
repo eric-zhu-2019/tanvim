@@ -1,0 +1,5 @@
+{
+  "fennel": { "branch": "main", "commit": "8d2f856968212d432bc9f21a5d4b492736eee1dc" },
+  "lazy.nvim": { "branch": "main", "commit": "db067881fff0fd4be8c00e5bde7492e0e1c77a2f" },
+  "tangerine": { "branch": "master", "commit": "07731b2967efe8549dd5fa35c82db584ca7eeca9" }
+}
